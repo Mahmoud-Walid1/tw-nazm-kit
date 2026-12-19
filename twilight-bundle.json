@@ -1,14 +1,1918 @@
 {
     "name": {
-        "ar": "tw-nazm-kit",
-        "en": "tw-nazm-kit"
+        "ar": "نَظْم",
+        "en": "Nazm Kit"
     },
     "description": {
-        "ar": "",
-        "en": ""
+        "ar": "حزمة نَظْم — 6 عناصر تفاعلية احترافية لمتاجر سلة (عروض موسمية، تصنيفات، بانرات عروض، سلايدر منتجات، آراء عملاء، وعرض بكجات ثلاثي الأبعاد).",
+        "en": "Nazm Kit — 6 interactive storefront components for Salla Twilight themes (seasonal carousel, categories, offer banners, product slider, testimonials, and 3D bundle showcase)."
     },
     "author_email": "mahmoud968542@gmail.com",
-    "support_url": "",
+    "support_url": "https://mahmoud-walid1.github.io/nazm-kit-docs/",
     "repository": "https://github.com/Mahmoud-Walid1/tw-nazm-kit",
-    "components": []
+    "components": [
+        {
+            "title": "تسوّق حسب التصنيف",
+            "icon": "sicon-layout-grid-rearrange",
+            "name": "shop-by-category",
+            "key": "60863aa5-65a5-4a6d-afb9-6f4e78fcef29",
+            "fields": [
+                {
+                    "id": "heading",
+                    "type": "string",
+                    "format": "text",
+                    "label": "عنوان القسم",
+                    "value": "تسوّق حسب التصنيف",
+                    "required": false,
+                    "maxLength": 80
+                },
+                {
+                    "id": "layoutStyle",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "نمط العرض",
+                    "source": "Manual",
+                    "required": false,
+                    "options": [
+                        {
+                            "label": "شرائح أفقية أنيقة (للتصنيفات الكثيرة)",
+                            "value": "pills"
+                        },
+                        {
+                            "label": "بطاقات بارزة",
+                            "value": "elevated"
+                        },
+                        {
+                            "label": "صورة كاملة مع نص متراكب",
+                            "value": "overlay"
+                        },
+                        {
+                            "label": "دوائر أنيقة",
+                            "value": "circles"
+                        },
+                        {
+                            "label": "صفوف أفقية مبسطة",
+                            "value": "minimal"
+                        }
+                    ],
+                    "selected": [
+                        {
+                            "label": "بطاقات بارزة",
+                            "value": "elevated"
+                        }
+                    ]
+                },
+                {
+                    "id": "displayMode",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "طريقة العرض والتمرير",
+                    "source": "Manual",
+                    "required": false,
+                    "options": [
+                        {
+                            "label": "ذكي (شبكة على الكمبيوتر وسلايدر تلقائي على الجوال)",
+                            "value": "auto"
+                        },
+                        {
+                            "label": "سلايدر أفقي دائم (كمبيوتر وجوال)",
+                            "value": "slider"
+                        },
+                        {
+                            "label": "شبكة ثابتة",
+                            "value": "grid"
+                        }
+                    ],
+                    "selected": [
+                        {
+                            "label": "ذكي (شبكة على الكمبيوتر وسلايدر تلقائي على الجوال)",
+                            "value": "auto"
+                        }
+                    ]
+                },
+                {
+                    "id": "autoPlay",
+                    "type": "boolean",
+                    "format": "switch",
+                    "label": "تمرير تلقائي",
+                    "value": true,
+                    "required": false
+                },
+                {
+                    "id": "autoPlaySeconds",
+                    "type": "number",
+                    "format": "number",
+                    "label": "مدة الثبات بالثواني (1 إلى 12)",
+                    "value": 2,
+                    "required": false
+                },
+                {
+                    "id": "desktopColumns",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "عدد الأعمدة على سطح المكتب",
+                    "source": "Manual",
+                    "required": false,
+                    "options": [
+                        {
+                            "label": "تلقائي حسب العدد",
+                            "value": "auto"
+                        },
+                        {
+                            "label": "3 أعمدة",
+                            "value": "3"
+                        },
+                        {
+                            "label": "4 أعمدة",
+                            "value": "4"
+                        },
+                        {
+                            "label": "5 أعمدة",
+                            "value": "5"
+                        },
+                        {
+                            "label": "6 أعمدة",
+                            "value": "6"
+                        }
+                    ],
+                    "selected": [
+                        {
+                            "label": "تلقائي حسب العدد",
+                            "value": "auto"
+                        }
+                    ]
+                },
+                {
+                    "id": "sectionBg",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون خلفية القسم (اختياري)",
+                    "required": false
+                },
+                {
+                    "id": "cardBg",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون خلفية البطاقة (اختياري)",
+                    "required": false
+                },
+                {
+                    "id": "textColor",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون النص (اختياري)",
+                    "required": false
+                },
+                {
+                    "id": "accentColor",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون التمييز (اختياري)",
+                    "required": false
+                },
+                {
+                    "id": "items",
+                    "type": "collection",
+                    "format": "collection",
+                    "label": "التصنيفات",
+                    "item_label": "تصنيف",
+                    "required": true,
+                    "minLength": 1,
+                    "maxLength": 24,
+                    "value": [],
+                    "fields": [
+                        {
+                            "id": "title",
+                            "type": "string",
+                            "format": "text",
+                            "label": "اسم التصنيف",
+                            "required": true,
+                            "minLength": 1,
+                            "maxLength": 80
+                        },
+                        {
+                            "id": "image",
+                            "type": "string",
+                            "format": "image",
+                            "label": "صورة التصنيف",
+                            "required": false
+                        },
+                        {
+                            "id": "url",
+                            "type": "string",
+                            "format": "url",
+                            "label": "رابط التصنيف",
+                            "inputType": "url",
+                            "required": true
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "بانر العروض",
+            "icon": "sicon-image-landscape",
+            "name": "offer-banner",
+            "key": "e9ae5064-8d65-4744-ab16-c778928cb4c8",
+            "fields": [
+                {
+                    "id": "heading",
+                    "type": "string",
+                    "format": "text",
+                    "label": "عنوان العرض",
+                    "required": false,
+                    "maxLength": 80
+                },
+                {
+                    "id": "description",
+                    "type": "string",
+                    "format": "textarea",
+                    "label": "وصف العرض",
+                    "required": false,
+                    "maxLength": 200
+                },
+                {
+                    "id": "image",
+                    "type": "string",
+                    "format": "image",
+                    "label": "صورة العرض",
+                    "required": false
+                },
+                {
+                    "id": "backgroundImage",
+                    "type": "string",
+                    "format": "image",
+                    "label": "صورة أو GIF لخلفية البانر (اختياري — مثالي لنمط إطار مميز)",
+                    "required": false
+                },
+                {
+                    "id": "overlayStrength",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "تعتيم خلفية البانر",
+                    "source": "Manual",
+                    "required": false,
+                    "options": [
+                        {
+                            "label": "خفيف",
+                            "value": "light"
+                        },
+                        {
+                            "label": "متوسط",
+                            "value": "medium"
+                        },
+                        {
+                            "label": "قوي",
+                            "value": "strong"
+                        }
+                    ],
+                    "selected": [
+                        {
+                            "label": "متوسط",
+                            "value": "medium"
+                        }
+                    ]
+                },
+                {
+                    "id": "actionLabel",
+                    "type": "string",
+                    "format": "text",
+                    "label": "نص الزر (يظهر عند إدخال الرابط)",
+                    "required": false,
+                    "maxLength": 36
+                },
+                {
+                    "id": "actionUrl",
+                    "type": "string",
+                    "format": "url",
+                    "inputType": "url",
+                    "label": "رابط الزر",
+                    "required": false
+                },
+                {
+                    "id": "layoutStyle",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "نمط البانر",
+                    "source": "Manual",
+                    "required": false,
+                    "options": [
+                        {
+                            "label": "مقسوم حديث",
+                            "value": "split"
+                        },
+                        {
+                            "label": "صورة خلفية كاملة",
+                            "value": "overlay"
+                        },
+                        {
+                            "label": "إطار مميز (Spotlight)",
+                            "value": "spotlight"
+                        },
+                        {
+                            "label": "شريط عرض مبسط",
+                            "value": "minimal"
+                        }
+                    ],
+                    "selected": [
+                        {
+                            "label": "مقسوم حديث",
+                            "value": "split"
+                        }
+                    ]
+                },
+                {
+                    "id": "mediaPosition",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "موضع الصورة",
+                    "source": "Manual",
+                    "required": false,
+                    "options": [
+                        {
+                            "label": "نهاية السطر (اليسار في العربية)",
+                            "value": "end"
+                        },
+                        {
+                            "label": "بداية السطر (اليمين في العربية)",
+                            "value": "start"
+                        }
+                    ],
+                    "selected": [
+                        {
+                            "label": "نهاية السطر (اليسار في العربية)",
+                            "value": "end"
+                        }
+                    ]
+                },
+                {
+                    "id": "autoPlay",
+                    "type": "boolean",
+                    "format": "switch",
+                    "label": "تمرير تلقائي بين العروض",
+                    "value": true,
+                    "required": false
+                },
+                {
+                    "id": "autoPlaySeconds",
+                    "type": "number",
+                    "format": "number",
+                    "label": "مدة عرض كل إعلان بالثواني (1 إلى 12)",
+                    "value": 3,
+                    "required": false
+                },
+                {
+                    "id": "controlsMode",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "أزرار التنقل بين العروض",
+                    "source": "Manual",
+                    "required": false,
+                    "options": [
+                        {
+                            "label": "بدون شريط تحكم (نظيف تمامًا)",
+                            "value": "none"
+                        },
+                        {
+                            "label": "أسهم فقط",
+                            "value": "arrows"
+                        },
+                        {
+                            "label": "كامل (أسهم + نقاط)",
+                            "value": "full"
+                        }
+                    ],
+                    "selected": [
+                        {
+                            "label": "بدون شريط تحكم (نظيف تمامًا)",
+                            "value": "none"
+                        }
+                    ]
+                },
+                {
+                    "id": "offers",
+                    "type": "collection",
+                    "format": "collection",
+                    "label": "عروض إضافية في نفس البانر (اختياري — للتبديل التلقائي)",
+                    "item_label": "عرض",
+                    "required": false,
+                    "minLength": 0,
+                    "maxLength": 7,
+                    "value": [],
+                    "fields": [
+                        {
+                            "id": "heading",
+                            "type": "string",
+                            "format": "text",
+                            "label": "عنوان العرض",
+                            "required": true,
+                            "minLength": 1,
+                            "maxLength": 80
+                        },
+                        {
+                            "id": "description",
+                            "type": "string",
+                            "format": "textarea",
+                            "label": "وصف العرض",
+                            "required": false,
+                            "maxLength": 200
+                        },
+                        {
+                            "id": "image",
+                            "type": "string",
+                            "format": "image",
+                            "label": "صورة العرض",
+                            "required": false
+                        },
+                        {
+                            "id": "backgroundImage",
+                            "type": "string",
+                            "format": "image",
+                            "label": "خلفية مخصصة للعرض (اختياري)",
+                            "required": false
+                        },
+                        {
+                            "id": "actionLabel",
+                            "type": "string",
+                            "format": "text",
+                            "label": "نص الزر",
+                            "required": false,
+                            "maxLength": 36
+                        },
+                        {
+                            "id": "actionUrl",
+                            "type": "string",
+                            "format": "url",
+                            "inputType": "url",
+                            "label": "رابط الزر",
+                            "required": false
+                        }
+                    ]
+                },
+                {
+                    "id": "sectionBg",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون خلفية القسم (اختياري)",
+                    "required": false
+                },
+                {
+                    "id": "surfaceBg",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون خلفية البانر (اختياري)",
+                    "required": false
+                },
+                {
+                    "id": "textColor",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون النص (اختياري)",
+                    "required": false
+                },
+                {
+                    "id": "accentColor",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون التمييز والزر (اختياري)",
+                    "required": false
+                }
+            ]
+        },
+        {
+            "title": "سلايدر المنتجات",
+            "icon": "sicon-shopping-bag",
+            "name": "product-slider",
+            "key": "4d3b8e1f-9a42-4c7d-b831-7e5a2c6d9104",
+            "fields": [
+                {
+                    "id": "heading",
+                    "type": "string",
+                    "format": "text",
+                    "label": "عنوان القسم",
+                    "value": "منتجات مختارة",
+                    "required": false,
+                    "maxLength": 80
+                },
+                {
+                    "id": "subtitle",
+                    "type": "string",
+                    "format": "text",
+                    "label": "وصف مختصر (اختياري)",
+                    "required": false,
+                    "maxLength": 140
+                },
+                {
+                    "id": "viewAllLabel",
+                    "type": "string",
+                    "format": "text",
+                    "label": "نص رابط عرض الكل",
+                    "required": false,
+                    "maxLength": 32
+                },
+                {
+                    "id": "viewAllUrl",
+                    "type": "string",
+                    "format": "url",
+                    "inputType": "url",
+                    "label": "رابط عرض الكل",
+                    "required": false
+                },
+                {
+                    "id": "dataSource",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "مصدر البيانات",
+                    "source": "Manual",
+                    "required": false,
+                    "options": [
+                        {
+                            "label": "ذكي (تلقائي من المتجر مع بديل يدوي)",
+                            "value": "hybrid"
+                        },
+                        {
+                            "label": "تلقائي من منتجات سلة فقط",
+                            "value": "dynamic"
+                        },
+                        {
+                            "label": "بطاقات يدوية مخصصة فقط",
+                            "value": "manual"
+                        }
+                    ],
+                    "selected": [
+                        {
+                            "label": "ذكي (تلقائي من المتجر مع بديل يدوي)",
+                            "value": "hybrid"
+                        }
+                    ]
+                },
+                {
+                    "id": "sallaSource",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "نوع الجلب التلقائي من سلة",
+                    "source": "Manual",
+                    "required": false,
+                    "options": [
+                        {
+                            "label": "أحدث المنتجات",
+                            "value": "latest"
+                        },
+                        {
+                            "label": "العروض والتخفيضات",
+                            "value": "offers"
+                        },
+                        {
+                            "label": "حسب تصنيفات محددة",
+                            "value": "categories"
+                        },
+                        {
+                            "label": "منتجات محددة",
+                            "value": "selected"
+                        }
+                    ],
+                    "selected": [
+                        {
+                            "label": "أحدث المنتجات",
+                            "value": "latest"
+                        }
+                    ]
+                },
+                {
+                    "id": "categoryIds",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "التصنيفات المستهدفة",
+                    "source": "Categories",
+                    "multichoice": true,
+                    "required": false
+                },
+                {
+                    "id": "productIds",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "المنتجات المختارة",
+                    "source": "Products",
+                    "multichoice": true,
+                    "required": false
+                },
+                {
+                    "id": "limit",
+                    "type": "number",
+                    "format": "number",
+                    "label": "الحد الأقصى للمنتجات",
+                    "value": 8,
+                    "required": false
+                },
+                {
+                    "id": "cardStyle",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "نمط البطاقة",
+                    "source": "Manual",
+                    "required": false,
+                    "options": [
+                        {
+                            "label": "بطاقة بارزة بظل ناعم",
+                            "value": "elevated"
+                        },
+                        {
+                            "label": "صورة كاملة (بوستر)",
+                            "value": "poster"
+                        },
+                        {
+                            "label": "إطار محدد",
+                            "value": "bordered"
+                        },
+                        {
+                            "label": "خلفية دافئة هادئة",
+                            "value": "soft"
+                        }
+                    ],
+                    "selected": [
+                        {
+                            "label": "بطاقة بارزة بظل ناعم",
+                            "value": "elevated"
+                        }
+                    ]
+                },
+                {
+                    "id": "showDigitalBadge",
+                    "type": "boolean",
+                    "format": "switch",
+                    "label": "إظهار الوسم الرقمي",
+                    "value": true,
+                    "required": false
+                },
+                {
+                    "id": "defaultDigitalBadge",
+                    "type": "string",
+                    "format": "text",
+                    "label": "نص الوسم الرقمي الافتراضي",
+                    "value": "ملف رقمي",
+                    "required": false,
+                    "maxLength": 28
+                },
+                {
+                    "id": "showRating",
+                    "type": "boolean",
+                    "format": "switch",
+                    "label": "إظهار التقييم",
+                    "value": true,
+                    "required": false
+                },
+                {
+                    "id": "showAddToCart",
+                    "type": "boolean",
+                    "format": "switch",
+                    "label": "إظهار زر الإضافة / العرض",
+                    "value": true,
+                    "required": false
+                },
+                {
+                    "id": "autoPlay",
+                    "type": "boolean",
+                    "format": "switch",
+                    "label": "تمرير تلقائي",
+                    "value": true,
+                    "required": false
+                },
+                {
+                    "id": "autoPlaySeconds",
+                    "type": "number",
+                    "format": "number",
+                    "label": "مدة الثبات بالثواني (1 إلى 12)",
+                    "value": 2,
+                    "required": false
+                },
+                {
+                    "id": "sectionBg",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون خلفية القسم (اختياري)",
+                    "required": false
+                },
+                {
+                    "id": "surfaceBg",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون خلفية البطاقات (بما فيها الخلفية الهادئة)",
+                    "required": false
+                },
+                {
+                    "id": "textColor",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون النص (اختياري)",
+                    "required": false
+                },
+                {
+                    "id": "accentColor",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون التمييز (اختياري)",
+                    "required": false
+                },
+                {
+                    "id": "manualItems",
+                    "type": "collection",
+                    "format": "collection",
+                    "label": "منتجات يدوية (أو بديلة)",
+                    "item_label": "منتج",
+                    "required": false,
+                    "minLength": 0,
+                    "maxLength": 16,
+                    "value": [],
+                    "fields": [
+                        {
+                            "id": "title",
+                            "type": "string",
+                            "format": "text",
+                            "label": "اسم المنتج",
+                            "required": true,
+                            "minLength": 1,
+                            "maxLength": 90
+                        },
+                        {
+                            "id": "image",
+                            "type": "string",
+                            "format": "image",
+                            "label": "صورة المنتج",
+                            "required": false
+                        },
+                        {
+                            "id": "url",
+                            "type": "string",
+                            "format": "url",
+                            "inputType": "url",
+                            "label": "رابط المنتج",
+                            "required": true
+                        },
+                        {
+                            "id": "price",
+                            "type": "string",
+                            "format": "text",
+                            "label": "السعر الحالي",
+                            "required": false,
+                            "maxLength": 24
+                        },
+                        {
+                            "id": "regularPrice",
+                            "type": "string",
+                            "format": "text",
+                            "label": "السعر قبل الخصم",
+                            "required": false,
+                            "maxLength": 24
+                        },
+                        {
+                            "id": "badge",
+                            "type": "string",
+                            "format": "text",
+                            "label": "وسم مخصص (يترك فارغًا للافتراضي)",
+                            "required": false,
+                            "maxLength": 28
+                        },
+                        {
+                            "id": "isDigital",
+                            "type": "boolean",
+                            "format": "switch",
+                            "label": "تفعيل الوسم الرقمي",
+                            "value": true,
+                            "required": false
+                        },
+                        {
+                            "id": "inStock",
+                            "type": "boolean",
+                            "format": "switch",
+                            "label": "متوفر بالمخزون",
+                            "value": true,
+                            "required": false
+                        },
+                        {
+                            "id": "rating",
+                            "type": "number",
+                            "format": "number",
+                            "label": "التقييم (من 5)",
+                            "required": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "العرض الموسمي الطائر",
+            "icon": "sicon-sparkles",
+            "name": "seasonal-carousel",
+            "key": "8f2c1a9d-3e64-4b5a-9c12-6d4e8f7a0319",
+            "fields": [
+                {
+                    "id": "heading",
+                    "type": "string",
+                    "format": "text",
+                    "label": "عنوان القسم",
+                    "value": "أبرز منتجات الموسم",
+                    "required": false,
+                    "maxLength": 80
+                },
+                {
+                    "id": "subtitle",
+                    "type": "string",
+                    "format": "text",
+                    "label": "وصف مختصر (اختياري)",
+                    "required": false,
+                    "maxLength": 140
+                },
+                {
+                    "id": "backgroundImage",
+                    "type": "string",
+                    "format": "image",
+                    "label": "صورة خلفية القسم (اختياري — مثل خلفية نافس أو الموسم)",
+                    "required": false
+                },
+                {
+                    "id": "overlayStrength",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "تعتيم خلفية الصورة",
+                    "source": "Manual",
+                    "required": false,
+                    "options": [
+                        {
+                            "label": "خفيف",
+                            "value": "light"
+                        },
+                        {
+                            "label": "متوسط",
+                            "value": "medium"
+                        },
+                        {
+                            "label": "قوي",
+                            "value": "strong"
+                        }
+                    ],
+                    "selected": [
+                        {
+                            "label": "متوسط",
+                            "value": "medium"
+                        }
+                    ]
+                },
+                {
+                    "id": "viewAllLabel",
+                    "type": "string",
+                    "format": "text",
+                    "label": "نص رابط تصفح الكل",
+                    "required": false,
+                    "maxLength": 32
+                },
+                {
+                    "id": "viewAllUrl",
+                    "type": "string",
+                    "format": "url",
+                    "inputType": "url",
+                    "label": "رابط تصفح الكل",
+                    "required": false
+                },
+                {
+                    "id": "dataSource",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "مصدر البيانات",
+                    "source": "Manual",
+                    "required": false,
+                    "options": [
+                        {
+                            "label": "ذكي (تلقائي من المتجر مع بديل يدوي)",
+                            "value": "hybrid"
+                        },
+                        {
+                            "label": "تلقائي من منتجات سلة فقط",
+                            "value": "dynamic"
+                        },
+                        {
+                            "label": "بطاقات يدوية مخصصة فقط",
+                            "value": "manual"
+                        }
+                    ],
+                    "selected": [
+                        {
+                            "label": "ذكي (تلقائي من المتجر مع بديل يدوي)",
+                            "value": "hybrid"
+                        }
+                    ]
+                },
+                {
+                    "id": "sallaSource",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "نوع الجلب التلقائي من سلة",
+                    "source": "Manual",
+                    "required": false,
+                    "options": [
+                        {
+                            "label": "تصنيف الموسم",
+                            "value": "categories"
+                        },
+                        {
+                            "label": "العروض والتخفيضات",
+                            "value": "offers"
+                        },
+                        {
+                            "label": "منتجات محددة",
+                            "value": "selected"
+                        },
+                        {
+                            "label": "أحدث المنتجات",
+                            "value": "latest"
+                        }
+                    ],
+                    "selected": [
+                        {
+                            "label": "تصنيف الموسم",
+                            "value": "categories"
+                        }
+                    ]
+                },
+                {
+                    "id": "categoryIds",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "تصنيفات الموسم",
+                    "source": "Categories",
+                    "multichoice": true,
+                    "required": false
+                },
+                {
+                    "id": "productIds",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "المنتجات المختارة",
+                    "source": "Products",
+                    "multichoice": true,
+                    "required": false
+                },
+                {
+                    "id": "limit",
+                    "type": "number",
+                    "format": "number",
+                    "label": "عدد البطاقات (3 إلى 24)",
+                    "value": 8,
+                    "required": false
+                },
+                {
+                    "id": "stageStyle",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "نمط المنصة الطائرة",
+                    "source": "Manual",
+                    "required": false,
+                    "options": [
+                        {
+                            "label": "طائر متدرج",
+                            "value": "floating"
+                        },
+                        {
+                            "label": "منصة مضاءة (Spotlight)",
+                            "value": "spotlight"
+                        },
+                        {
+                            "label": "صف هادئ متناسق",
+                            "value": "minimal"
+                        }
+                    ],
+                    "selected": [
+                        {
+                            "label": "طائر متدرج",
+                            "value": "floating"
+                        }
+                    ]
+                },
+                {
+                    "id": "cardStyle",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "نمط البطاقة",
+                    "source": "Manual",
+                    "required": false,
+                    "options": [
+                        {
+                            "label": "صورة كاملة (بوستر)",
+                            "value": "poster"
+                        },
+                        {
+                            "label": "بطاقة بارزة",
+                            "value": "elevated"
+                        },
+                        {
+                            "label": "إطار محدد",
+                            "value": "bordered"
+                        },
+                        {
+                            "label": "خلفية هادئة",
+                            "value": "soft"
+                        }
+                    ],
+                    "selected": [
+                        {
+                            "label": "صورة كاملة (بوستر)",
+                            "value": "poster"
+                        }
+                    ]
+                },
+                {
+                    "id": "autoPlay",
+                    "type": "boolean",
+                    "format": "switch",
+                    "label": "تمرير تلقائي دوري",
+                    "value": true,
+                    "required": false
+                },
+                {
+                    "id": "autoPlaySeconds",
+                    "type": "number",
+                    "format": "number",
+                    "label": "مدة الثبات بالثواني (1 إلى 12)",
+                    "value": 2,
+                    "required": false
+                },
+                {
+                    "id": "controlsMode",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "أزرار ومؤشرات التحكم السفلية",
+                    "source": "Manual",
+                    "required": false,
+                    "options": [
+                        {
+                            "label": "بدون شريط تحكم (نظيف تمامًا)",
+                            "value": "none"
+                        },
+                        {
+                            "label": "أسهم فقط بدون ترقيم",
+                            "value": "arrows"
+                        },
+                        {
+                            "label": "كامل (أسهم + ترقيم/نقاط)",
+                            "value": "full"
+                        }
+                    ],
+                    "selected": [
+                        {
+                            "label": "بدون شريط تحكم (نظيف تمامًا)",
+                            "value": "none"
+                        }
+                    ]
+                },
+                {
+                    "id": "showDigitalBadge",
+                    "type": "boolean",
+                    "format": "switch",
+                    "label": "إظهار الوسم الرقمي",
+                    "value": true,
+                    "required": false
+                },
+                {
+                    "id": "defaultDigitalBadge",
+                    "type": "string",
+                    "format": "text",
+                    "label": "نص الوسم الرقمي الافتراضي",
+                    "value": "ملف رقمي",
+                    "required": false,
+                    "maxLength": 28
+                },
+                {
+                    "id": "showRating",
+                    "type": "boolean",
+                    "format": "switch",
+                    "label": "إظهار التقييم",
+                    "value": true,
+                    "required": false
+                },
+                {
+                    "id": "showAddToCart",
+                    "type": "boolean",
+                    "format": "switch",
+                    "label": "إظهار زر الإضافة / العرض",
+                    "value": true,
+                    "required": false
+                },
+                {
+                    "id": "sectionBg",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون خلفية القسم (اختياري)",
+                    "required": false
+                },
+                {
+                    "id": "surfaceBg",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون خلفية البطاقات (بما فيها الخلفية الهادئة)",
+                    "required": false
+                },
+                {
+                    "id": "textColor",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون النص (اختياري)",
+                    "required": false
+                },
+                {
+                    "id": "accentColor",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون التمييز (اختياري)",
+                    "required": false
+                },
+                {
+                    "id": "manualItems",
+                    "type": "collection",
+                    "format": "collection",
+                    "label": "منتجات يدوية (أو بديلة)",
+                    "item_label": "منتج",
+                    "required": false,
+                    "minLength": 0,
+                    "maxLength": 24,
+                    "value": [],
+                    "fields": [
+                        {
+                            "id": "title",
+                            "type": "string",
+                            "format": "text",
+                            "label": "اسم المنتج",
+                            "required": true,
+                            "minLength": 1,
+                            "maxLength": 90
+                        },
+                        {
+                            "id": "image",
+                            "type": "string",
+                            "format": "image",
+                            "label": "صورة المنتج",
+                            "required": false
+                        },
+                        {
+                            "id": "url",
+                            "type": "string",
+                            "format": "url",
+                            "inputType": "url",
+                            "label": "رابط المنتج",
+                            "required": true
+                        },
+                        {
+                            "id": "price",
+                            "type": "string",
+                            "format": "text",
+                            "label": "السعر الحالي",
+                            "required": false,
+                            "maxLength": 24
+                        },
+                        {
+                            "id": "regularPrice",
+                            "type": "string",
+                            "format": "text",
+                            "label": "السعر قبل الخصم",
+                            "required": false,
+                            "maxLength": 24
+                        },
+                        {
+                            "id": "badge",
+                            "type": "string",
+                            "format": "text",
+                            "label": "وسم مخصص (يترك فارغًا للافتراضي)",
+                            "required": false,
+                            "maxLength": 28
+                        },
+                        {
+                            "id": "isDigital",
+                            "type": "boolean",
+                            "format": "switch",
+                            "label": "تفعيل الوسم الرقمي",
+                            "value": true,
+                            "required": false
+                        },
+                        {
+                            "id": "inStock",
+                            "type": "boolean",
+                            "format": "switch",
+                            "label": "متوفر بالمخزون",
+                            "value": true,
+                            "required": false
+                        },
+                        {
+                            "id": "rating",
+                            "type": "number",
+                            "format": "number",
+                            "label": "التقييم (من 5)",
+                            "required": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "آراء العملاء",
+            "icon": "sicon-star",
+            "name": "testimonials-slider",
+            "key": "c3a91e4b-7d25-4f8a-9b63-2e8f4c1a7502",
+            "fields": [
+                {
+                    "id": "heading",
+                    "type": "string",
+                    "format": "text",
+                    "label": "عنوان القسم",
+                    "value": "قالوا عنا",
+                    "required": false,
+                    "maxLength": 80
+                },
+                {
+                    "id": "subtitle",
+                    "type": "string",
+                    "format": "text",
+                    "label": "وصف مختصر (اختياري)",
+                    "required": false,
+                    "maxLength": 140
+                },
+                {
+                    "id": "viewAllLabel",
+                    "type": "string",
+                    "format": "text",
+                    "label": "نص رابط عرض الكل",
+                    "required": false,
+                    "maxLength": 32
+                },
+                {
+                    "id": "viewAllUrl",
+                    "type": "string",
+                    "format": "url",
+                    "inputType": "url",
+                    "label": "رابط عرض الكل",
+                    "required": false
+                },
+                {
+                    "id": "layoutStyle",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "نمط العرض",
+                    "source": "Manual",
+                    "required": false,
+                    "options": [
+                        {
+                            "label": "تركيز على النجوم (للتقييمات بدون نص)",
+                            "value": "stars-focus"
+                        },
+                        {
+                            "label": "أفاتار علوي عائم",
+                            "value": "floating-avatar"
+                        },
+                        {
+                            "label": "تحريري بإطار جانبي",
+                            "value": "editorial"
+                        },
+                        {
+                            "label": "إطار داكن مميز",
+                            "value": "spotlight"
+                        },
+                        {
+                            "label": "هادئ مبسّط",
+                            "value": "minimal"
+                        }
+                    ],
+                    "selected": [
+                        {
+                            "label": "أفاتار علوي عائم",
+                            "value": "floating-avatar"
+                        }
+                    ]
+                },
+                {
+                    "id": "dataSource",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "مصدر التقييمات",
+                    "source": "Manual",
+                    "required": false,
+                    "options": [
+                        {
+                            "label": "ذكي (تلقائي من المتجر مع بديل يدوي)",
+                            "value": "hybrid"
+                        },
+                        {
+                            "label": "تلقائي من تقييمات المتجر فقط",
+                            "value": "dynamic"
+                        },
+                        {
+                            "label": "تقييمات يدوية مخصصة فقط",
+                            "value": "manual"
+                        }
+                    ],
+                    "selected": [
+                        {
+                            "label": "ذكي (تلقائي من المتجر مع بديل يدوي)",
+                            "value": "hybrid"
+                        }
+                    ]
+                },
+                {
+                    "id": "limit",
+                    "type": "number",
+                    "format": "number",
+                    "label": "الحد الأقصى للتقييمات (3 إلى 24)",
+                    "value": 9,
+                    "required": false
+                },
+                {
+                    "id": "showRating",
+                    "type": "boolean",
+                    "format": "switch",
+                    "label": "إظهار تقييم النجوم",
+                    "value": true,
+                    "required": false
+                },
+                {
+                    "id": "showVerified",
+                    "type": "boolean",
+                    "format": "switch",
+                    "label": "إظهار شارة عميل موثق",
+                    "value": true,
+                    "required": false
+                },
+                {
+                    "id": "autoPlay",
+                    "type": "boolean",
+                    "format": "switch",
+                    "label": "تمرير تلقائي",
+                    "value": true,
+                    "required": false
+                },
+                {
+                    "id": "autoPlaySeconds",
+                    "type": "number",
+                    "format": "number",
+                    "label": "مدة الثبات بالثواني (1 إلى 12)",
+                    "value": 2,
+                    "required": false
+                },
+                {
+                    "id": "showProgress",
+                    "type": "boolean",
+                    "format": "switch",
+                    "label": "إظهار شريط التقدم السفلي",
+                    "value": false,
+                    "required": false
+                },
+                {
+                    "id": "backgroundImage",
+                    "type": "string",
+                    "format": "image",
+                    "label": "صورة خلفية القسم (اختياري)",
+                    "required": false
+                },
+                {
+                    "id": "overlayStrength",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "تعتيم خلفية الصورة",
+                    "source": "Manual",
+                    "required": false,
+                    "options": [
+                        {
+                            "label": "خفيف",
+                            "value": "light"
+                        },
+                        {
+                            "label": "متوسط",
+                            "value": "medium"
+                        },
+                        {
+                            "label": "قوي",
+                            "value": "strong"
+                        }
+                    ],
+                    "selected": [
+                        {
+                            "label": "متوسط",
+                            "value": "medium"
+                        }
+                    ]
+                },
+                {
+                    "id": "sectionBg",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون خلفية القسم (اختياري)",
+                    "required": false
+                },
+                {
+                    "id": "surfaceBg",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون خلفية البطاقات (اختياري)",
+                    "required": false
+                },
+                {
+                    "id": "textColor",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون النص (اختياري)",
+                    "required": false
+                },
+                {
+                    "id": "accentColor",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون التمييز (اختياري)",
+                    "required": false
+                },
+                {
+                    "id": "items",
+                    "type": "collection",
+                    "format": "collection",
+                    "label": "آراء العملاء (يدوية أو بديلة)",
+                    "item_label": "تقييم",
+                    "required": false,
+                    "minLength": 0,
+                    "maxLength": 24,
+                    "value": [],
+                    "fields": [
+                        {
+                            "id": "author",
+                            "type": "string",
+                            "format": "text",
+                            "label": "اسم العميل",
+                            "required": true,
+                            "minLength": 1,
+                            "maxLength": 60
+                        },
+                        {
+                            "id": "role",
+                            "type": "string",
+                            "format": "text",
+                            "label": "الصفة أو المنتج المشتَرى (اختياري)",
+                            "required": false,
+                            "maxLength": 50
+                        },
+                        {
+                            "id": "comment",
+                            "type": "string",
+                            "format": "textarea",
+                            "label": "نص التقييم (اختياري)",
+                            "required": false,
+                            "maxLength": 280
+                        },
+                        {
+                            "id": "avatar",
+                            "type": "string",
+                            "format": "image",
+                            "label": "صورة العميل (اختياري)",
+                            "required": false
+                        },
+                        {
+                            "id": "rating",
+                            "type": "number",
+                            "format": "number",
+                            "label": "التقييم من 5",
+                            "value": 5,
+                            "required": false
+                        },
+                        {
+                            "id": "verified",
+                            "type": "boolean",
+                            "format": "switch",
+                            "label": "عميل موثق",
+                            "value": true,
+                            "required": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "مجلد ورف البكجات التفاعلي",
+            "icon": "sicon-folder-open",
+            "name": "bundle-showcase",
+            "key": "a7e4d2c9-5b18-4f3a-8e61-9c2d7b4f1805",
+            "fields": [
+                {
+                    "id": "heading",
+                    "type": "string",
+                    "format": "text",
+                    "label": "عنوان القسم",
+                    "value": "محتويات البكج المتكامل",
+                    "required": false,
+                    "maxLength": 90
+                },
+                {
+                    "id": "subtitle",
+                    "type": "string",
+                    "format": "text",
+                    "label": "وصف فرعي اختياري",
+                    "value": "تصفح جميع الملفات المرتبة داخل البكج أو اضغط على أي ملف لمعاينته",
+                    "required": false,
+                    "maxLength": 140
+                },
+                {
+                    "id": "displayStyle",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "نمط العرض البصري",
+                    "source": "Manual",
+                    "required": false,
+                    "options": [
+                        { "label": "رف الملفات التفاعلي (مكتبة)", "value": "bookshelf" },
+                        { "label": "مجلد البكج التفاعلي (فولدر ملفات)", "value": "folder-deck" }
+                    ],
+                    "selected": [{ "label": "رف الملفات التفاعلي (مكتبة)", "value": "bookshelf" }]
+                },
+                {
+                    "id": "bundleMode",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "وضع العرض",
+                    "source": "Manual",
+                    "required": false,
+                    "options": [
+                        { "label": "محتويات بكج واحد متكامل (سعر وزر شراء موحّد)", "value": "single-bundle" },
+                        { "label": "عدة بكجات بمحتويات وأسعار مستقلة", "value": "multi-bundles" },
+                        { "label": "منتجات مستقلة", "value": "multi-items" }
+                    ],
+                    "selected": [{ "label": "محتويات بكج واحد متكامل (سعر وزر شراء موحّد)", "value": "single-bundle" }]
+                },
+                {
+                    "id": "themePreset",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "مظهر الخلفية",
+                    "source": "Manual",
+                    "required": false,
+                    "options": [
+                        { "label": "وراثة ألوان الثيم تلقائيًا", "value": "inherit" },
+                        { "label": "ورقي تحريري دافئ", "value": "warm-paper" },
+                        { "label": "داكن ستوديو فخم", "value": "dark-studio" }
+                    ],
+                    "selected": [{ "label": "وراثة ألوان الثيم تلقائيًا", "value": "inherit" }]
+                },
+                {
+                    "id": "backgroundImage",
+                    "type": "string",
+                    "format": "image",
+                    "label": "صورة خلفية مخصصة للقسم (اختياري)",
+                    "required": false
+                },
+                {
+                    "id": "overlayStrength",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "تعتيم خلفية الصورة",
+                    "source": "Manual",
+                    "required": false,
+                    "options": [
+                        { "label": "خفيف", "value": "light" },
+                        { "label": "متوسط", "value": "medium" },
+                        { "label": "قوي", "value": "strong" }
+                    ],
+                    "selected": [{ "label": "متوسط", "value": "medium" }]
+                },
+                {
+                    "id": "autoPlay",
+                    "type": "boolean",
+                    "format": "switch",
+                    "label": "عرض الملفات تلقائيًا ثم الانتقال إلى البكج التالي",
+                    "value": true,
+                    "required": false
+                },
+                {
+                    "id": "autoPlaySeconds",
+                    "type": "number",
+                    "format": "number",
+                    "label": "مدة الثبات بالثواني (1 إلى 12)",
+                    "value": 3,
+                    "required": false
+                },
+                {
+                    "id": "showContentsStrip",
+                    "type": "boolean",
+                    "format": "switch",
+                    "label": "إظهار شريط الصور المصغرة في وضع المجلد",
+                    "value": true,
+                    "required": false
+                },
+                {
+                    "id": "bundleTitle",
+                    "type": "string",
+                    "format": "text",
+                    "label": "اسم البكج الموحّد (في وضع البكج الواحد)",
+                    "required": false,
+                    "maxLength": 90
+                },
+                {
+                    "id": "bundleSubtitle",
+                    "type": "string",
+                    "format": "text",
+                    "label": "وصف مختصر لشريط شراء البكج",
+                    "required": false,
+                    "maxLength": 120
+                },
+                {
+                    "id": "bundlePrice",
+                    "type": "string",
+                    "format": "text",
+                    "label": "سعر البكج الكامل (ريال)",
+                    "required": false,
+                    "maxLength": 20
+                },
+                {
+                    "id": "bundleRegularPrice",
+                    "type": "string",
+                    "format": "text",
+                    "label": "السعر قبل الخصم للبكج (اختياري)",
+                    "required": false,
+                    "maxLength": 20
+                },
+                {
+                    "id": "bundleProductId",
+                    "type": "string",
+                    "format": "text",
+                    "label": "معرّف منتج البكج في سلة للإضافة الفورية للسلة (اختياري)",
+                    "required": false,
+                    "maxLength": 40
+                },
+                {
+                    "id": "bundleUrl",
+                    "type": "string",
+                    "format": "url",
+                    "label": "رابط صفحة البكج في المتجر (بديل عند عدم استخدام زر السلة)",
+                    "required": false
+                },
+                {
+                    "id": "bundleCtaLabel",
+                    "type": "string",
+                    "format": "text",
+                    "label": "نص زر شراء البكج",
+                    "value": "احصل على البكج كاملًا",
+                    "required": false,
+                    "maxLength": 40
+                },
+                {
+                    "id": "bundleIncludedBadge",
+                    "type": "string",
+                    "format": "text",
+                    "label": "وسم انتماء الملف للبكج",
+                    "value": "جزء من البكج",
+                    "required": false,
+                    "maxLength": 30
+                },
+                {
+                    "id": "dataSource",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "مصدر العناصر (في وضع المنتجات المتعددة)",
+                    "source": "Manual",
+                    "required": false,
+                    "options": [
+                        { "label": "إدخال يدوي مخصص", "value": "manual" },
+                        { "label": "جلب تلقائي من منتجات سلة", "value": "salla" }
+                    ],
+                    "selected": [{ "label": "إدخال يدوي مخصص", "value": "manual" }]
+                },
+                {
+                    "id": "sallaSource",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "نوع الجلب من سلة",
+                    "source": "Manual",
+                    "required": false,
+                    "options": [
+                        { "label": "أحدث المنتجات", "value": "latest" },
+                        { "label": "العروض والتخفيضات", "value": "offers" },
+                        { "label": "منتجات تصنيف محدد", "value": "categories" }
+                    ],
+                    "selected": [{ "label": "أحدث المنتجات", "value": "latest" }]
+                },
+                {
+                    "id": "categoryId",
+                    "type": "items",
+                    "format": "dropdown-list",
+                    "label": "التصنيف المختار عند الجلب من سلة",
+                    "source": "categories",
+                    "required": false,
+                    "options": [],
+                    "selected": []
+                },
+                {
+                    "id": "limit",
+                    "type": "number",
+                    "format": "number",
+                    "label": "عدد الملفات لكل بكج أو عدد المنتجات (1 إلى 16)",
+                    "value": 10,
+                    "required": false
+                },
+                {
+                    "id": "sectionBg",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون خلفية القسم (اختياري)",
+                    "required": false
+                },
+                {
+                    "id": "surfaceBg",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون البطاقة والمجلد (اختياري)",
+                    "required": false
+                },
+                {
+                    "id": "textColor",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون النص (اختياري)",
+                    "required": false
+                },
+                {
+                    "id": "accentColor",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون التمييز الأساسي (اختياري)",
+                    "required": false
+                },
+                {
+                    "id": "bundles",
+                    "type": "collection",
+                    "format": "collection",
+                    "label": "عدة بكجات — أضف كل بكج برمز مختلف واكتب رمزه في ملفاته",
+                    "item_label": "بكج",
+                    "required": false,
+                    "minLength": 0,
+                    "maxLength": 8,
+                    "value": [],
+                    "fields": [
+                        {
+                            "id": "bundleKey",
+                            "type": "string",
+                            "format": "text",
+                            "label": "رمز البكج",
+                            "required": true,
+                            "maxLength": 40
+                        },
+                        {
+                            "id": "title",
+                            "type": "string",
+                            "format": "text",
+                            "label": "اسم البكج",
+                            "required": true,
+                            "maxLength": 90
+                        },
+                        {
+                            "id": "subtitle",
+                            "type": "string",
+                            "format": "text",
+                            "label": "وصف مختصر لشريط شراء البكج",
+                            "required": false,
+                            "maxLength": 120
+                        },
+                        {
+                            "id": "price",
+                            "type": "string",
+                            "format": "text",
+                            "label": "سعر البكج الكامل (ريال)",
+                            "required": false,
+                            "maxLength": 20
+                        },
+                        {
+                            "id": "regularPrice",
+                            "type": "string",
+                            "format": "text",
+                            "label": "السعر قبل الخصم للبكج (اختياري)",
+                            "required": false,
+                            "maxLength": 20
+                        },
+                        {
+                            "id": "productId",
+                            "type": "string",
+                            "format": "text",
+                            "label": "معرّف منتج البكج في سلة للإضافة الفورية للسلة (اختياري)",
+                            "required": false,
+                            "maxLength": 40
+                        },
+                        {
+                            "id": "url",
+                            "type": "string",
+                            "format": "url",
+                            "label": "رابط صفحة البكج في المتجر (بديل عند عدم استخدام زر السلة)",
+                            "required": false
+                        }
+                    ]
+                },
+                {
+                    "id": "items",
+                    "type": "collection",
+                    "format": "collection",
+                    "label": "ملفات البكج / المنتجات",
+                    "item_label": "ملف",
+                    "required": false,
+                    "minLength": 0,
+                    "maxLength": 128,
+                    "value": [],
+                    "fields": [
+                        {
+                            "id": "bundleKey",
+                            "type": "string",
+                            "format": "text",
+                            "label": "رمز البكج في وضع عدة بكجات (مثال علوم)",
+                            "required": false,
+                            "maxLength": 40
+                        },
+                        {
+                            "id": "title",
+                            "type": "string",
+                            "format": "text",
+                            "label": "اسم الملف أو المنتج",
+                            "required": true,
+                            "minLength": 1,
+                            "maxLength": 80
+                        },
+                        {
+                            "id": "subtitle",
+                            "type": "string",
+                            "format": "text",
+                            "label": "عنوان فرعي قصير (اختياري)",
+                            "required": false,
+                            "maxLength": 70
+                        },
+                        {
+                            "id": "description",
+                            "type": "string",
+                            "format": "textarea",
+                            "label": "وصف مختصر يوضح محتوى الملف (اختياري)",
+                            "required": false,
+                            "maxLength": 200
+                        },
+                        {
+                            "id": "image",
+                            "type": "string",
+                            "format": "image",
+                            "label": "صورة الغلاف (اختياري)",
+                            "required": false
+                        },
+                        {
+                            "id": "formatBadge",
+                            "type": "string",
+                            "format": "text",
+                            "label": "صيغة أو وسم الملف (مثل PDF + Word)",
+                            "required": false,
+                            "maxLength": 24
+                        },
+                        {
+                            "id": "spineColor",
+                            "type": "string",
+                            "format": "color",
+                            "label": "لون الكعب / التبويب (اختياري)",
+                            "required": false
+                        },
+                        {
+                            "id": "category",
+                            "type": "string",
+                            "format": "text",
+                            "label": "تبويب الفلترة (اختياري — مثل عروض، أوراق عمل)",
+                            "required": false,
+                            "maxLength": 30
+                        },
+                        {
+                            "id": "price",
+                            "type": "string",
+                            "format": "text",
+                            "label": "سعر الملف خارج البكج أو سعر المنتج المنفرد (اختياري)",
+                            "required": false,
+                            "maxLength": 20
+                        },
+                        {
+                            "id": "regularPrice",
+                            "type": "string",
+                            "format": "text",
+                            "label": "السعر قبل الخصم (اختياري)",
+                            "required": false,
+                            "maxLength": 20
+                        },
+                        {
+                            "id": "productId",
+                            "type": "string",
+                            "format": "text",
+                            "label": "معرّف المنتج للسلة (في وضع المنتجات المتعددة)",
+                            "required": false,
+                            "maxLength": 40
+                        },
+                        {
+                            "id": "url",
+                            "type": "string",
+                            "format": "url",
+                            "label": "رابط الملف أو المنتج (اختياري)",
+                            "required": false
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "templates": [],
+    "features": []
 }

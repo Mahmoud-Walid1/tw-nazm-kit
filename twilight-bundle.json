@@ -1,14 +1,14 @@
 {
     "name": {
-        "ar": "نَظْم",
-        "en": "Nazm Kit"
+        "ar": "tw-nazm-kit",
+        "en": "tw-nazm-kit"
     },
     "description": {
-        "ar": "حزمة نَظْم — 6 عناصر تفاعلية احترافية لمتاجر سلة (عروض موسمية، تصنيفات، بانرات عروض، سلايدر منتجات، آراء عملاء، وعرض بكجات ثلاثي الأبعاد).",
-        "en": "Nazm Kit — 6 interactive storefront components for Salla Twilight themes (seasonal carousel, categories, offer banners, product slider, testimonials, and 3D bundle showcase)."
+        "ar": null,
+        "en": null
     },
     "author_email": "mahmoud968542@gmail.com",
-    "support_url": "https://mahmoud-walid1.github.io/nazm-kit-docs/",
+    "support_url": null,
     "repository": "https://github.com/Mahmoud-Walid1/tw-nazm-kit",
     "components": [
         {
@@ -1519,10 +1519,21 @@
                     "source": "Manual",
                     "required": false,
                     "options": [
-                        { "label": "رف الملفات التفاعلي (مكتبة)", "value": "bookshelf" },
-                        { "label": "مجلد البكج التفاعلي (فولدر ملفات)", "value": "folder-deck" }
+                        {
+                            "label": "رف الملفات التفاعلي (مكتبة)",
+                            "value": "bookshelf"
+                        },
+                        {
+                            "label": "مجلد البكج التفاعلي (فولدر ملفات)",
+                            "value": "folder-deck"
+                        }
                     ],
-                    "selected": [{ "label": "رف الملفات التفاعلي (مكتبة)", "value": "bookshelf" }]
+                    "selected": [
+                        {
+                            "label": "رف الملفات التفاعلي (مكتبة)",
+                            "value": "bookshelf"
+                        }
+                    ]
                 },
                 {
                     "id": "bundleMode",
@@ -1532,11 +1543,25 @@
                     "source": "Manual",
                     "required": false,
                     "options": [
-                        { "label": "محتويات بكج واحد متكامل (سعر وزر شراء موحّد)", "value": "single-bundle" },
-                        { "label": "عدة بكجات بمحتويات وأسعار مستقلة", "value": "multi-bundles" },
-                        { "label": "منتجات مستقلة", "value": "multi-items" }
+                        {
+                            "label": "محتويات بكج واحد متكامل (سعر وزر شراء موحّد)",
+                            "value": "single-bundle"
+                        },
+                        {
+                            "label": "عدة بكجات بمحتويات وأسعار مستقلة",
+                            "value": "multi-bundles"
+                        },
+                        {
+                            "label": "منتجات مستقلة",
+                            "value": "multi-items"
+                        }
                     ],
-                    "selected": [{ "label": "محتويات بكج واحد متكامل (سعر وزر شراء موحّد)", "value": "single-bundle" }]
+                    "selected": [
+                        {
+                            "label": "محتويات بكج واحد متكامل (سعر وزر شراء موحّد)",
+                            "value": "single-bundle"
+                        }
+                    ]
                 },
                 {
                     "id": "themePreset",
@@ -1546,11 +1571,25 @@
                     "source": "Manual",
                     "required": false,
                     "options": [
-                        { "label": "وراثة ألوان الثيم تلقائيًا", "value": "inherit" },
-                        { "label": "ورقي تحريري دافئ", "value": "warm-paper" },
-                        { "label": "داكن ستوديو فخم", "value": "dark-studio" }
+                        {
+                            "label": "وراثة ألوان الثيم تلقائيًا",
+                            "value": "inherit"
+                        },
+                        {
+                            "label": "ورقي تحريري دافئ",
+                            "value": "warm-paper"
+                        },
+                        {
+                            "label": "داكن ستوديو فخم",
+                            "value": "dark-studio"
+                        }
                     ],
-                    "selected": [{ "label": "وراثة ألوان الثيم تلقائيًا", "value": "inherit" }]
+                    "selected": [
+                        {
+                            "label": "وراثة ألوان الثيم تلقائيًا",
+                            "value": "inherit"
+                        }
+                    ]
                 },
                 {
                     "id": "backgroundImage",
@@ -1567,11 +1606,25 @@
                     "source": "Manual",
                     "required": false,
                     "options": [
-                        { "label": "خفيف", "value": "light" },
-                        { "label": "متوسط", "value": "medium" },
-                        { "label": "قوي", "value": "strong" }
+                        {
+                            "label": "خفيف",
+                            "value": "light"
+                        },
+                        {
+                            "label": "متوسط",
+                            "value": "medium"
+                        },
+                        {
+                            "label": "قوي",
+                            "value": "strong"
+                        }
                     ],
-                    "selected": [{ "label": "متوسط", "value": "medium" }]
+                    "selected": [
+                        {
+                            "label": "متوسط",
+                            "value": "medium"
+                        }
+                    ]
                 },
                 {
                     "id": "autoPlay",
@@ -1670,10 +1723,21 @@
                     "source": "Manual",
                     "required": false,
                     "options": [
-                        { "label": "إدخال يدوي مخصص", "value": "manual" },
-                        { "label": "جلب تلقائي من منتجات سلة", "value": "salla" }
+                        {
+                            "label": "إدخال يدوي مخصص",
+                            "value": "manual"
+                        },
+                        {
+                            "label": "جلب تلقائي من منتجات سلة",
+                            "value": "salla"
+                        }
                     ],
-                    "selected": [{ "label": "إدخال يدوي مخصص", "value": "manual" }]
+                    "selected": [
+                        {
+                            "label": "إدخال يدوي مخصص",
+                            "value": "manual"
+                        }
+                    ]
                 },
                 {
                     "id": "sallaSource",
@@ -1683,11 +1747,25 @@
                     "source": "Manual",
                     "required": false,
                     "options": [
-                        { "label": "أحدث المنتجات", "value": "latest" },
-                        { "label": "العروض والتخفيضات", "value": "offers" },
-                        { "label": "منتجات تصنيف محدد", "value": "categories" }
+                        {
+                            "label": "أحدث المنتجات",
+                            "value": "latest"
+                        },
+                        {
+                            "label": "العروض والتخفيضات",
+                            "value": "offers"
+                        },
+                        {
+                            "label": "منتجات تصنيف محدد",
+                            "value": "categories"
+                        }
                     ],
-                    "selected": [{ "label": "أحدث المنتجات", "value": "latest" }]
+                    "selected": [
+                        {
+                            "label": "أحدث المنتجات",
+                            "value": "latest"
+                        }
+                    ]
                 },
                 {
                     "id": "categoryId",

@@ -1991,7 +1991,16 @@
             ]
         }
     ],
-    "templates": [],
+    "templates": [
+        {
+            "id": "448b8b33-5d3a-4f0d-9233-a9b50e1337c4",
+            "path": "templates.nazm-home",
+            "category_id": "569758432",
+            "primary_color": "#0f766e",
+            "thumbnail": "templates-thumbs/nazm-home.jpg",
+            "is_default": true
+        }
+    ],
     "features": [],
     "settings": []
 }
